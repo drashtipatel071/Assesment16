@@ -112,7 +112,7 @@ const Navbar = () => {
               <div>
                 <div className="flex justify-between mb-1">
                   <label className="block text-sm font-medium text-gray-400">Password</label>
-                  <a href="#" className="text-sm text-blue-400 hover:text-blue-300 transition-colors">Forgot?</a>
+                  <button type="button" className="text-sm text-blue-400 hover:text-blue-300 transition-colors">Forgot?</button>
                 </div>
                 <input 
                   type="password" 
@@ -131,7 +131,7 @@ const Navbar = () => {
             </form>
 
             <p className="mt-6 text-center text-sm text-gray-400">
-              Don't have an account? <a href="#" className="text-white hover:underline transition-all">Sign up</a>
+              Don't have an account? <button type="button" className="text-white hover:underline transition-all">Sign up</button>
             </p>
           </div>
         </div>

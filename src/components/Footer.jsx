@@ -33,9 +33,9 @@ const Footer = () => {
           <div className="space-y-4">
             <h4 className="text-white font-semibold mb-4 tracking-wide uppercase text-sm">Legal</h4>
             <ul className="space-y-2">
-              <li><a href="#" className="text-gray-400 hover:text-white transition-colors duration-300">Privacy Policy</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-white transition-colors duration-300">Terms of Service</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-white transition-colors duration-300">Returns</a></li>
+              <li><Link to="/privacy" className="text-gray-400 hover:text-white transition-colors duration-300">Privacy Policy</Link></li>
+              <li><Link to="/terms" className="text-gray-400 hover:text-white transition-colors duration-300">Terms of Service</Link></li>
+              <li><Link to="/returns" className="text-gray-400 hover:text-white transition-colors duration-300">Returns</Link></li>
             </ul>
           </div>
         </div>
@@ -47,7 +47,7 @@ const Footer = () => {
           <div className="flex gap-4">
             {/* Social Icons Placeholders */}
             {['Twitter', 'Instagram', 'LinkedIn'].map((social) => (
-              <a key={social} href="#" className="text-gray-500 hover:text-white transition-colors duration-300 text-sm">
+              <a key={social} href={`https://${social.toLowerCase()}.com`} target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-white transition-colors duration-300 text-sm">
                 {social}
               </a>
             ))}
